@@ -1,0 +1,13 @@
+# AI Company Requirements
+# Python 3.8+
+
+# No external dependencies required for core functionality
+# The system uses only Python standard library:
+# - multiprocessing for agent subprocesses
+# - threading for message routing
+# - queue for task management
+# - logging for agent logging
+
+# Optional dependencies for extended functionality:
+# anthropic>=0.18.0  # If you want to integrate with Claude API
+# openai>=1.0.0      # If you want to integrate with OpenAI API
